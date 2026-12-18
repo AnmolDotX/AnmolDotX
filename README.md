@@ -1,6 +1,6 @@
 # Hey, I'm Anmol Kumar 👋
 
-** UI Engineer · Full-Stack AI Engineer **
+**UI Engineer · Full-Stack AI Engineer**
 
 I build web apps that *work beautifully and look intentional.*
 
